@@ -63,6 +63,7 @@ main p{font-size:17px;line-height:1.65;color:var(--body);margin:0 0 10px;max-wid
  h2{font-size:30px}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.attrition-visual{padding:24px;border-radius:10px;background:#fff;border:1px solid var(--line);align-self:start}
 </style>
 </head>
 <body>
@@ -83,7 +84,8 @@ main p{font-size:17px;line-height:1.65;color:var(--body);margin:0 0 10px;max-wid
  </div>
  <nav aria-label="Jump to project">
   <div class="lbl" style="margin-bottom:6px">JUMP TO PROJECT</div>
-  <a class="jump" href="#p1"><span>01</span>Nigeria public revenue</a>
+  <a class="jump" href="#p1"><span>01</span>Employee attrition</a>
+  <a class="jump" href="#p2"><span>02</span>Nigeria public revenue</a>
  </nav>
 </aside>
 
@@ -104,14 +106,34 @@ main p{font-size:17px;line-height:1.65;color:var(--body);margin:0 0 10px;max-wid
 
  <section id="p1" class="proj">
   <div>
-   <div class="lbl">PROJECT 01 · SQL</div>
+   <div class="lbl">PROJECT 01 · PYTHON</div>
+   <h3>Employee Attrition Analysis</h3>
+   <p><b>Question:</b> What is associated with employees leaving, and what should a business investigate further?</p>
+   <p><b>Finding:</b> In a fictional HR dataset, 36.3% of employees working overtime left, compared with 6.2% of those not working overtime. The relationship remained after accounting for satisfaction, income and job level.</p>
+   <p><b>What I did:</b> Explored 1,470 records, compared groups and tested six logistic regression models. These are associations, not proof of causes.</p>
+   <p class="lbl">Python · pandas · Logistic regression</p>
+   <a class="lnk" href="https://github.com/Databykelly/employee-attrition-analysis" target="_blank" rel="noopener">View case study →</a>
+  </div>
+  <div class="attrition-visual" role="img" aria-label="Attrition rates in fictional HR data: 36.3 percent for employees working overtime and 6.2 percent for employees not working overtime">
+   <div class="lbl">EMPLOYEE ATTRITION · OVERTIME COMPARISON</div>
+   <div style="display:grid;gap:10px;margin-top:24px">
+    <div><b>Overtime</b> · 36.3%<div style="background:#d5e5de;border-radius:4px;overflow:hidden;height:18px;margin-top:6px"><div style="width:90.75%;background:#0b6b4b;height:100%"></div></div></div>
+    <div><b>No overtime</b> · 6.2%<div style="background:#d5e5de;border-radius:4px;overflow:hidden;height:18px;margin-top:6px"><div style="width:15.5%;background:#0b6b4b;height:100%"></div></div></div>
+   </div>
+   <p style="font-size:13px;margin-top:26px;color:#33463f">Fictional teaching dataset · Rates shown on a shared 0–40% scale.</p>
+  </div>
+ </section>
+
+ <section id="p2" class="proj">
+  <div>
+   <div class="lbl">PROJECT 02 · SQL</div>
    <h3>Nigeria Public Revenue Allocation Analysis</h3>
    <p><b>Purpose:</b> Analyse five years of public revenue allocations to see how funds were distributed and where patterns shifted.</p>
-   <p><b>Key finding:</b> [KEY FINDING 1]</p>
+   <p><b>Work completed:</b> Combined five financial years of government data into a cleaned council-level table; separate SQL analysis is documented in the project repository.</p>
    <p class="lbl">SQL · Excel</p>
-   <a class="lnk" href="[GITHUB LINK 1]">View code →</a><a class="lnk" href="[WRITE-UP LINK]">Write-up →</a>
+   <a class="lnk" href="https://github.com/Databykelly/FAAC-Revenue-Analysis" target="_blank" rel="noopener">View code and write-up →</a>
   </div>
-  <img src="images/project1.png" alt="Chart from the Nigeria public revenue allocation analysis" loading="lazy">
+  <img src="faac-illustration.svg" alt="Illustration for the Nigeria public revenue allocation analysis" loading="lazy">
  </section>
 
 
